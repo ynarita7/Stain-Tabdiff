@@ -11,5 +11,27 @@ impute/
 workspace/
 debug/
 tabdiff/result/
+result/
 
 **/ckpt/*
+
+# Visualization files
+temp_plot_*.html
+
+# Other temporary files
+*.log
+.DS_Store
+
+# Generated files and directories
+.serena/
+=2.0.1
+CLAUDE.md
+mcp_setup/
+scripts/
+generative-evaluation-prdc/
+setup.py
+
+# Modified files to ignore
+process_dataset.py
+eval/visualize_density.py
+tabdiff/main.py
